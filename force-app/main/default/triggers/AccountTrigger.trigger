@@ -1,4 +1,4 @@
 trigger AccountTrigger on Account (after insert) {
-    boolean bypassTrigger = false;
+    boolean enhancedBypass = false;
     system.debug('Inside Trigger');
 }
